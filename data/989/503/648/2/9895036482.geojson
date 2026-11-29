@@ -9,7 +9,19 @@
     "geom:bbox":"28.05708,-29.47912,28.05708,-29.47912",
     "geom:latitude":-29.47912,
     "geom:longitude":28.05708,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Mohale",
+    "gn:country_code":"LS",
+    "gn:dem":2326,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12687282,
+    "gn:latitude":-29.47912,
+    "gn:longitude":28.05708,
+    "gn:modification_date":"2023-12-21",
+    "gn:name":"Mohale",
     "gn:population":1932,
+    "gn:timezone":"Africa/Maseru",
     "iso:country":"LS",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85673827 (Maseru), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12687282: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12687282"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895036482,
-    "wof:lastmodified":1795735207,
+    "wof:lastmodified":1795932846,
     "wof:name":"Mohale",
     "wof:parent_id":85673827,
     "wof:placetype":"locality",
