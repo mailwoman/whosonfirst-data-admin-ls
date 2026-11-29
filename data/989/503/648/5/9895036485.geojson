@@ -9,7 +9,19 @@
     "geom:bbox":"28.54947,-29.271,28.54947,-29.271",
     "geom:latitude":-29.271,
     "geom:longitude":28.54947,
+    "gn:admin1_code":"12",
+    "gn:asciiname":"Seshote",
+    "gn:country_code":"LS",
+    "gn:dem":2154,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12687285,
+    "gn:latitude":-29.271,
+    "gn:longitude":28.54947,
+    "gn:modification_date":"2023-12-21",
+    "gn:name":"Seshote",
     "gn:population":1858,
+    "gn:timezone":"Africa/Maseru",
     "iso:country":"LS",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85673843 (Leribe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12687285: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12687285"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895036485,
-    "wof:lastmodified":1795735207,
+    "wof:lastmodified":1795932846,
     "wof:name":"Seshote",
     "wof:parent_id":85673843,
     "wof:placetype":"locality",

@@ -9,7 +9,19 @@
     "geom:bbox":"28.48002,-29.33531,28.48002,-29.33531",
     "geom:latitude":-29.33531,
     "geom:longitude":28.48002,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Katse",
+    "gn:country_code":"LS",
+    "gn:dem":1976,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12687286,
+    "gn:latitude":-29.33531,
+    "gn:longitude":28.48002,
+    "gn:modification_date":"2023-12-21",
+    "gn:name":"Katse",
     "gn:population":2870,
+    "gn:timezone":"Africa/Maseru",
     "iso:country":"LS",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85673857 (Thaba-Tseka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12687286: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12687286"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895036486,
-    "wof:lastmodified":1795735207,
+    "wof:lastmodified":1795932846,
     "wof:name":"Katse",
     "wof:parent_id":85673857,
     "wof:placetype":"locality",

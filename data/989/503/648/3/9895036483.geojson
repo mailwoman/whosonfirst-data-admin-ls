@@ -9,7 +9,19 @@
     "geom:bbox":"28.12965,-30.19397,28.12965,-30.19397",
     "geom:latitude":-30.19397,
     "geom:longitude":28.12965,
+    "gn:admin1_code":"18",
+    "gn:asciiname":"Mphaki",
+    "gn:country_code":"LS",
+    "gn:dem":1999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12687283,
+    "gn:latitude":-30.19397,
+    "gn:longitude":28.12965,
+    "gn:modification_date":"2023-12-21",
+    "gn:name":"Mphaki",
     "gn:population":1978,
+    "gn:timezone":"Africa/Maseru",
     "iso:country":"LS",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85673833 (Quthing), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12687283: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12687283"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895036483,
-    "wof:lastmodified":1795735207,
+    "wof:lastmodified":1795932846,
     "wof:name":"Mphaki",
     "wof:parent_id":85673833,
     "wof:placetype":"locality",
